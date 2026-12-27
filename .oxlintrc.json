@@ -1,5 +1,6 @@
 {
   "ignorePatterns": [
+    "apps/bugraaydingoz-web/public/games/orbbound/**",
     "**/.astro/**",
     "**/.svelte-kit/**",
     "**/build/**",
